@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.key
+
+# Data / models
+*.db
+chroma/
+data/raw/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
